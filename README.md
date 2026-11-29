@@ -2,7 +2,7 @@
   <h1>KProxy</h1>
   <p><strong>Connectivity. Refined.</strong></p>
   <p>Advanced proxy connectivity for Android.<br>Intelligent routing, precise diagnostics and your own infrastructure.</p>
-  <p><code>v0.16.14</code> &nbsp; / &nbsp; <code>Build 30</code> &nbsp; / &nbsp; <code>Android</code></p>
+  <p><code>v2027.01.01-Space.23-Melange</code> &nbsp; / &nbsp; <code>Build 31</code> &nbsp; / &nbsp; <code>Android</code></p>
   <p><strong>€5 once</strong> &nbsp; · &nbsp; No recurring app subscription &nbsp; · &nbsp; 29 languages</p>
 </div>
 
